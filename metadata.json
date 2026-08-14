@@ -1,0 +1,6 @@
+{
+  "name": "RUET Academic Hub & AI Study Companion",
+  "description": "Noise-free academic hub, dual-verified CT scheduler, structured polling, resource vault, and Gemini AI study companion tailored for RUET engineering students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
